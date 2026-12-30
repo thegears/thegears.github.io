@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.thegears.minegram",
+        "sha256_cert_fingerprints": ["E2:B0:33:59:56:BF:50:D7:33:4D:F8:97:5E:6E:65:39:85:39:F2:0E:AD:5C:2F:44:D4:A1:34:A6:FD:C0:CF:4C"]
+      }
+    }]
